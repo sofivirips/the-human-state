@@ -6,8 +6,8 @@ const authors = {
   },
 };
 
-const articles = [{
-  id: 'affective-governance', section: 'research', author: 'sofia', featured: true, figure: true,
+const articles = [researchProtocol, {
+  id: 'affective-governance', section: 'research', author: 'sofia', figure: true,
   sources: firstPostSources,
   en: { ...firstPostEnglish, caption: 'Editorial illustration of affect, belonging and protection.', nodes: ['Affect', 'Belonging', 'Protection'] },
   es: { ...firstPostSpanish, caption: 'Ilustración editorial sobre el afecto, la pertenencia y la protección.', nodes: ['Afecto', 'Pertenencia', 'Protección'] },

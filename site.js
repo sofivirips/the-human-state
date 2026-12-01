@@ -12,6 +12,13 @@ function figure(copy) {
     </div><figcaption>${escape(copy.caption)}</figcaption></figure>`;
 }
 
+function protocolCover(copy) {
+  return `<figure class="figure protocol-figure"><div class="protocol-cover" aria-hidden="true">
+    <div class="cover-rings"></div><div class="cover-rings cover-rings-offset"></div>
+    <div class="cover-terms">${copy.nodes.map(node => `<span>${escape(node)}</span>`).join('')}</div>
+    </div><figcaption>${escape(copy.caption)}</figcaption></figure>`;
+}
+
 function render() {
   const preferred = navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en';
   const parts = location.hash.slice(2).split('/');
@@ -41,16 +48,17 @@ function render() {
     const featured = articles.find(item => item.featured);
     const copy = featured[lang];
     const otherArticles = articles.filter(item => item !== featured);
-    main.innerHTML = `<div class="hero"><div class="hero-text"><p class="label">${t.featured}</p>
+    main.innerHTML = `<div class="hero hero-cover"><div class="hero-text"><p class="label">${escape(copy.format || t.featured)}</p>
       <h1>${escape(copy.title)}</h1><p class="deck">${escape(copy.summary)}</p><p class="byline">${authorLink(featured.author)}</p>
-      <a class="read" href="${href(lang, `article/${featured.id}`)}">${t.read}</a></div>${featured.figure ? figure(copy) : ''}</div>
+      <a class="read" href="${href(lang, `article/${featured.id}`)}">${t.read}</a></div>${featured.cover ? protocolCover(copy) : featured.figure ? figure(copy) : ''}</div>
       ${otherArticles.length ? `<section aria-labelledby="latest"><h2 class="section-heading" id="latest">${t.latest}</h2>${archive(otherArticles, 'h3')}</section>` : ''}`;
   } else if (article) {
     const copy = article[lang];
     title = copy.title;
-    main.innerHTML = `<article class="reading"><p class="label"><a href="${href(lang, article.section)}">${t[article.section]}</a></p>
+    main.innerHTML = `<article class="reading"><p class="label"><a href="${href(lang, article.section)}">${escape(copy.format || t[article.section])}</a></p>
       <h1>${escape(title)}</h1><p class="deck">${escape(copy.summary)}</p><p class="byline">${authorLink(article.author)}</p>
       ${copy.translation ? `<p class="translation" lang="${lang}">${escape(copy.translation)}</p>` : ''}
+      ${article.pdf ? `<p><a class="read pdf-link" href="${escape(article.pdf)}" hreflang="en" type="application/pdf">${escape(copy.pdfLabel)}</a></p>` : ''}
       <div class="prose">${articleBody(copy.body)}${article.sources?.length ? `<h2>${t.sources}</h2><ul>${article.sources.map(([label, url]) => `<li><a href="${escape(url)}">${escape(label)}</a></li>`).join('')}</ul>` : ''}${copy.note ? `<p class="editing-note">${escape(copy.note)}</p>` : ''}</div><a class="read" href="${href(lang)}">${t.back}</a></article>`;
   } else if (activeSection) {
     title = t[activeSection];

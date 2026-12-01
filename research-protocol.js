@@ -1,0 +1,36 @@
+const researchProtocol = {
+  id: 'affective-governance-protocol', section: 'research', author: 'sofia', featured: true,
+  pdf: 'affective-governance-protocol.pdf', cover: true,
+  en: {
+    title: 'Affective Governance',
+    summary: 'How bonds of belonging become grounds for political authority and its contestation.',
+    format: 'Research protocol', pdfLabel: 'Read the full protocol (PDF, English)',
+    nodes: ['Belonging', 'Obligation', 'Authority'],
+    caption: 'The protocol follows a bond from belonging to obligation to the public judgment of authority.',
+    body: [
+      'When a government promises to protect families, whom do people picture? One person might hear a duty to secure a border. Another might hear a duty to keep a family together as it crosses that border. The same promise can give people grounds to endorse a decision or to question the government’s right to make it in their name.',
+      { heading: 'The research question' },
+      'How do political institutions shape bonds of belonging and obligation that people can, in turn, draw on to sustain or challenge institutional authority? Institutions give public meaning to attachments through laws, classifications, rituals and promises. People may take up those meanings, widen the circle of people they include, or invoke a duty against the institution that gave it political force.',
+      { heading: 'From belonging to political judgment' },
+      'The framework brings together work on affect, the politics of belonging and legitimacy. It traces what an institution invites an audience to value, who owes what to whom, and how people use that duty to judge the institution’s entitlement to act. The working hypothesis is that a perceived breach can turn an obligation into grounds for contestation when people hold the institution responsible and can voice a claim. A person may dispute a particular exercise of authority while accepting the institution’s wider mandate.',
+      { heading: 'Method and limits' },
+      'The protocol proposes a qualitative, interpretive synthesis of published scholarship. It compares passages that connect parts of the proposed relationship and considers rival explanations such as coercion, strategic appeals and criticism grounded in an independent norm. The migration example is hypothetical. The design can clarify the conditions under which the explanation is plausible. Establishing how often the relationship occurs, who endorses an authority, or whether a challenge changes a decision would require evidence from a specific setting.',
+    ],
+  },
+  es: {
+    title: 'Gobernanza afectiva',
+    summary: 'Cómo los vínculos de pertenencia se convierten en la base de la autoridad política y de su impugnación.',
+    format: 'Protocolo de investigación', pdfLabel: 'Leer el protocolo completo (PDF en inglés)',
+    nodes: ['Pertenencia', 'Obligación', 'Autoridad'],
+    caption: 'El protocolo sigue un vínculo desde la pertenencia y la obligación hasta el juicio público sobre la autoridad.',
+    body: [
+      'Cuando un gobierno promete proteger a las familias, ¿en quién piensa la gente? Una persona puede entender que hay un deber de asegurar la frontera. Otra puede entender que hay un deber de mantener unida a una familia que la cruza. Una misma promesa puede dar razones para respaldar una decisión o para cuestionar el derecho del gobierno a tomarla en su nombre.',
+      { heading: 'La pregunta de investigación' },
+      '¿Cómo configuran las instituciones políticas vínculos de pertenencia y obligación a los que las personas pueden recurrir para sostener o cuestionar la autoridad institucional? Las instituciones dan un significado público a esos vínculos mediante leyes, clasificaciones, rituales y promesas. Las personas pueden adoptar esos significados, ampliar el círculo de quienes quedan incluidos o invocar un deber frente a la institución que le dio fuerza política.',
+      { heading: 'De la pertenencia al juicio político' },
+      'El marco reúne trabajos sobre el afecto, la política de la pertenencia y la legitimidad. Examina qué invita a valorar una institución, quién le debe qué a quién y cómo se usa ese deber para juzgar el derecho de la institución a actuar. La hipótesis de trabajo es que un incumplimiento percibido puede convertir una obligación en motivo de impugnación cuando las personas atribuyen la responsabilidad a la institución y pueden expresar una demanda. Es posible cuestionar un ejercicio concreto de la autoridad y, al mismo tiempo, aceptar el mandato general de la institución.',
+      { heading: 'Método y límites' },
+      'El protocolo propone una síntesis cualitativa e interpretativa de la literatura publicada. Compara pasajes que conectan distintos elementos de la relación y considera explicaciones alternativas, como la coerción, las apelaciones estratégicas y las críticas basadas en una norma independiente. El ejemplo migratorio es hipotético. El diseño puede precisar en qué condiciones la explicación resulta plausible. Para establecer con qué frecuencia ocurre la relación, quién respalda a una autoridad o si una impugnación cambia una decisión, haría falta evidencia de un contexto concreto.',
+    ],
+  },
+};
